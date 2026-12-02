@@ -1,6 +1,55 @@
 {
   "boletins": [
     {
+      "data": "2026-12-02",
+      "atualizadoAs": "07:10",
+      "semNovidades": false,
+      "comercio": [
+        {
+          "fato": "Segundo o Jornal Contábil, que cita comunicado do Comitê Gestor do IBS (CGIBS) e da Receita Federal, as empresas do projeto piloto da DeRE (Declaração de Regimes Específicos) podem testar desde 30/11 o envio de eventos transacionais no ambiente de Produção Restrita (ambiente de testes). O novo pacote de arquivos técnicos traz 11 eventos, ligados a serviços remunerados por preço, operações de crédito, antecipação de recebíveis, arranjos de pagamento, seguros, planos de saúde e concursos de prognósticos. Um evento de seguros, previdência complementar e capitalização (D-2251) ficou para atualização posterior. IBS = Imposto sobre Bens e Serviços.",
+          "impacto": "A DeRE vale para setores com regras específicas na reforma, como financeiro e seguros, e o teste é restrito a empresas do piloto. Lojas em geral não precisam agir agora, mas podem perguntar ao contador se o negócio se enquadra em algum desses regimes.",
+          "fonte": "Jornal Contábil",
+          "url": "https://jornalcontabil.com.br/noticia/dere-empresas-ja-podem-testar-novos-eventos/",
+          "quando": "01/12, 14:16"
+        },
+        {
+          "fato": "Segundo o Jornal Contábil, o saque-aniversário do FGTS entra na última rodada de 2026: quem nasceu em dezembro e aderiu à modalidade pode sacar a partir de 01/12 até 26/02/2027. Aniversariantes de outubro têm até 30/12/2026 e os de novembro até 29/01/2027. Quem adere ao saque-aniversário perde o direito de sacar todo o saldo em caso de demissão sem justa causa, mantendo a multa rescisória quando devida.",
+          "impacto": "Parte dos clientes e dos funcionários pode ter esse dinheiro disponível no fim do ano. Quem tem equipe deve estar pronto para dúvidas sobre a regra de demissão para quem aderiu.",
+          "fonte": "Jornal Contábil",
+          "url": "https://jornalcontabil.com.br/noticia/fgts-ultimo-saque-aniversario-de-2026-tem-prazo-ate-fevereiro-de-2027/",
+          "quando": "01/12, 16:09"
+        }
+      ],
+      "legislacao": [
+        {
+          "sigla": "PL 2.926/2023",
+          "ementa": "Projeto que cria um marco legal para as instituições operadoras de infraestruturas do mercado financeiro no Sistema de Pagamentos Brasileiro, consolidando em lei regras hoje dispersas em normas infralegais e definindo as competências de fiscalização do Banco Central e da CVM (Comissão de Valores Mobiliários).",
+          "tramitacao": "Na pauta da Comissão de Constituição e Justiça (CCJ) do Senado desta quarta-feira (02/12), podendo ser votado. Não é PEC e não altera tributos; foi incluído por tratar da infraestrutura de pagamentos usada pelo comércio.",
+          "fonte": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/audios/2026/12/operadoras-do-sistema-de-pagamentos-brasileiro-podem-ganhar-marco-legal"
+        }
+      ],
+      "juridico": [],
+      "fontes": [
+        {
+          "nome": "Jornal Contábil",
+          "url": "https://jornalcontabil.com.br/feed/"
+        },
+        {
+          "nome": "Agência Brasil – Economia",
+          "url": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml"
+        },
+        {
+          "nome": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/rss"
+        },
+        {
+          "nome": "API Dados Abertos da Câmara (PECs)",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes"
+        }
+      ]
+    },
+    {
       "data": "2026-12-01",
       "atualizadoAs": "07:15",
       "semNovidades": false,
@@ -734,51 +783,6 @@
         {
           "nome": "Jornal Contábil",
           "url": "https://jornalcontabil.com.br/noticia/fgts-decisao-do-stj-afeta-vale-transporte-pago-em-dinheiro/"
-        }
-      ]
-    },
-    {
-      "data": "2026-11-13",
-      "atualizadoAs": "08:01",
-      "semNovidades": false,
-      "comercio": [
-        {
-          "fato": "INPC (inflação usada para corrigir salários, medida pelo IBGE) subiu 0,22% em outubro e acumula 4,49% em 12 meses. O IPCA, inflação oficial, ficou em 0,14% no mês e 4,63% em 12 meses.",
-          "impacto": "O INPC acumulado é referência para o reajuste salarial de várias categorias. Use-o para se planejar para a próxima negociação da convenção coletiva.",
-          "fonte": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/inpc-inflacao-que-corrige-salarios-acumula-449-em-12-meses",
-          "quando": "12/11, 10:11"
-        },
-        {
-          "fato": "Pesquisa do Thomson Reuters Institute com 577 profissionais contábeis e tributários: 52,9% dizem que seus escritórios estão em fase inicial de preparação para a reforma tributária, e 70% ainda não calcularam o custo de adaptação.",
-          "impacto": "Não espere o contador chamar: pergunte agora como ficam o sistema de notas, a apuração da CBS e o caixa em 2027.",
-          "fonte": "Jornal Contábil",
-          "url": "https://jornalcontabil.com.br/noticia/reforma-tributaria-avanca-mas-contadores-seguem-despreparados/",
-          "quando": "12/11, 12:17"
-        }
-      ],
-      "legislacao": [
-        {
-          "sigla": "PLP 299/2026 (ajuste fiscal)",
-          "ementa": "Projeto de lei complementar do governo que reduz benefícios tributários (isenções, créditos e regimes especiais) e permite novas restrições à compensação de tributos, além de mudar regras de gastos públicos a partir de 2027.",
-          "tramitacao": "Texto principal aprovado no Plenário do Senado em 12/11/2026, por 45 votos a 31. Quatro destaques ficam para terça, 17/11; depois o projeto vai à Câmara dos Deputados. Ainda não é lei.",
-          "fonte": "Agência Senado",
-          "url": "https://www12.senado.leg.br/noticias/materias/2026/11/12/texto-principal-do-ajuste-fiscal-e-aprovado-pelo-senado"
-        }
-      ],
-      "juridico": [],
-      "fontes": [
-        {
-          "nome": "Agência Senado",
-          "url": "https://www12.senado.leg.br/noticias/materias/2026/11/12/texto-principal-do-ajuste-fiscal-e-aprovado-pelo-senado"
-        },
-        {
-          "nome": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/inpc-inflacao-que-corrige-salarios-acumula-449-em-12-meses"
-        },
-        {
-          "nome": "Jornal Contábil",
-          "url": "https://jornalcontabil.com.br/noticia/reforma-tributaria-avanca-mas-contadores-seguem-despreparados/"
         }
       ]
     }
