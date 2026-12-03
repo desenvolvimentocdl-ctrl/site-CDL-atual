@@ -1,6 +1,62 @@
 {
   "boletins": [
     {
+      "data": "2026-12-03",
+      "atualizadoAs": "07:15",
+      "semNovidades": false,
+      "comercio": [
+        {
+          "fato": "Segundo a Agência Brasil, a Receita Federal e o Comitê Gestor do IBS (CGIBS) regulamentaram, em ato conjunto publicado no Diário Oficial da União em 02/12, o Programa Nacional de Conformidade Tributária (PNCT): empresas que cometerem erros de boa-fé na aplicação das novas regras do IBS (Imposto sobre Bens e Serviços) e da CBS (Contribuição sobre Bens e Serviços) não serão punidas com multa em 2027. A adesão é automática, sem inscrição, e a empresa pode declarar que não quer participar. A proteção exige transparência, cooperação (responder ao Fisco nos prazos) e coerência, além de cinco condições, entre elas dúvida relevante sem orientação oficial na data da operação, interpretação com fundamento técnico e ausência de intenção de fraude. A regulamentação vale até 31/12/2027.",
+          "impacto": "Dá mais segurança ao lojista no primeiro ano da cobrança, mas não dispensa as obrigações: guardar a justificativa das decisões tomadas e responder rápido às comunicações do Fisco. Vale conversar com o contador sobre como documentar as dúvidas de interpretação.",
+          "fonte": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/erros-de-boa-fe-na-reforma-tributaria-nao-terao-multa-diz-receita",
+          "quando": "02/12, 16:41"
+        },
+        {
+          "fato": "Segundo o Jornal Contábil, a Receita Federal abriu consulta pública para revisar as listas de produtos que continuarão sujeitos ao IPI (Imposto sobre Produtos Industrializados) a partir de 01/01/2027, em razão da industrialização incentivada na Zona Franca de Manaus. As sugestões podem ser enviadas de 01 a 09/12/2026. A reforma prevê a redução a zero das alíquotas do IPI em 2027, com essa exceção.",
+          "impacto": "Interessa a quem fabrica, importa ou revende mercadorias que possam constar nas listas. Lojistas podem pedir ao contador ou ao fornecedor que confira se os produtos que vendem aparecem e se o enquadramento está correto.",
+          "fonte": "Jornal Contábil",
+          "url": "https://jornalcontabil.com.br/noticia/ipi-2027-receita-abre-consulta-e-empresas-precisam-revisar-lista-de-produtos/",
+          "quando": "02/12, 12:10"
+        },
+        {
+          "fato": "Segundo o Jornal Contábil, contratos de fornecimento, prestação de serviços e parcerias com preço fixo e vigência de vários anos, assinados em 2026, atravessarão as etapas de transição da CBS e do IBS, nas quais mudam as regras de tributação e de aproveitamento de créditos. A matéria recomenda que empresários, jurídico e contador avaliem se os contratos têm cláusulas para lidar com os efeitos da nova legislação.",
+          "impacto": "Quem tem contrato de longo prazo com fornecedores ou clientes pode revisar, com apoio do contador ou advogado, se há cláusula de revisão de preço diante de mudança de tributos.",
+          "fonte": "Jornal Contábil",
+          "url": "https://jornalcontabil.com.br/noticia/cbs-e-ibs-um-detalhe-nos-contratos-pode-gerar-prejuizo-para-sua-empresa/",
+          "quando": "02/12, 12:08"
+        }
+      ],
+      "legislacao": [
+        {
+          "sigla": "MP 1.399/2026",
+          "ementa": "Medida provisória que estabelece as alíquotas do Imposto Seletivo (IS), tributo criado pela reforma tributária sobre produtos considerados nocivos à saúde ou ao meio ambiente.",
+          "tramitacao": "Comissão mista instalada em 02/12, com a senadora Eliziane Gama (PSD-MA) como presidente e o deputado Reginaldo Lopes (PT-MG) como relator. Segundo o relator, a votação na comissão deverá ocorrer até a próxima semana. Segundo a Agência Senado, o imposto entra em vigor em fevereiro de 2027. Não é PEC.",
+          "fonte": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/audios/2026/12/instalada-comissao-mista-que-vai-analisar-mp-do-imposto-seletivo"
+        }
+      ],
+      "juridico": [],
+      "fontes": [
+        {
+          "nome": "Agência Brasil – Economia",
+          "url": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml"
+        },
+        {
+          "nome": "Jornal Contábil",
+          "url": "https://jornalcontabil.com.br/feed/"
+        },
+        {
+          "nome": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/rss"
+        },
+        {
+          "nome": "API Dados Abertos da Câmara (PECs)",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes"
+        }
+      ]
+    },
+    {
       "data": "2026-12-02",
       "atualizadoAs": "07:10",
       "semNovidades": false,
@@ -705,84 +761,6 @@
         {
           "nome": "Jornal Contábil — STF e jornada 6x1",
           "url": "https://jornalcontabil.com.br/noticia/escala-5x2-stf-interrompe-julgamento-mas-decisao-de-dino-permanece/"
-        }
-      ]
-    },
-    {
-      "data": "2026-11-16",
-      "atualizadoAs": "16:53",
-      "semNovidades": false,
-      "comercio": [
-        {
-          "fato": "O perdão (remissão) das dívidas do INSS do MEI (Microempreendedor Individual), previsto na Lei Complementar 238/2026, será automático, sem precisar de pedido. Vale para a parte do INSS do DAS-MEI vencida até 13/10/2026, com juros e multas. O ICMS e o ISS do mesmo DAS continuam devidos. O perdão passa a valer em 1º/1/2027.",
-          "impacto": "Para manter o perdão, quem continuar MEI precisa pagar em dia o DAS-MEI de janeiro a junho de 2027. A DASN-Simei (declaração anual do MEI) continua obrigatória.",
-          "fonte": "Receita Federal",
-          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/perdao-das-dividas-do-mei-sera-automatico-nao-e-preciso-fazer-pedido",
-          "quando": "16/11, 09:06"
-        },
-        {
-          "fato": "O PGDAS-D (sistema onde a empresa do Simples Nacional calcula o imposto do mês) foi atualizado para a reforma tributária. Nas apurações de novembro e dezembro de 2026 é preciso informar a folha de salários dos últimos 12 meses para todas as atividades. A partir de 2027, todas as apurações serão pelo regime de competência.",
-          "impacto": "Confira com o contador se a folha dos últimos 12 meses está pronta para a apuração de novembro. O que for declarado no PGDAS-D também vai definir as alíquotas de IBS e CBS que aparecem na nota fiscal.",
-          "fonte": "Receita Federal",
-          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/pgdas-d-e-atualizado-para-atender-a-reforma-tributaria-a-partir-de-novembro-de-2026",
-          "quando": "13/11, 11:44"
-        },
-        {
-          "fato": "O Portal Nacional da NF-e adiou de 16/11 para 14/12 a entrada em produção de notas técnicas da reforma: a do Simples Nacional (NT 2026.005), a que liga a nota ao pagamento (NT 2026.006, base para o split payment, o recolhimento do imposto no momento do pagamento) e a do valor líquido do produto (NT 2026.008).",
-          "impacto": "Quem é do Simples ganha um mês a mais para atualizar o emissor de notas. Pergunte ao fornecedor do sistema quando a versão nova estará disponível.",
-          "fonte": "Portal Nacional da NF-e",
-          "url": "https://www.nfe.fazenda.gov.br/portal/informe.aspx?ehCTG=false",
-          "quando": "13/11"
-        },
-        {
-          "fato": "Quem pediu para entrar no Simples Nacional em 2027 e regularizou pendências nos últimos dias do prazo (até 30/10) pode estar aparecendo temporariamente como indeferido. A Receita fará o processamento final, e o resultado definitivo poderá ser consultado no Portal do Simples Nacional a partir de 20/11.",
-          "impacto": "Se a sua empresa pediu o Simples para 2027, consulte em \"Acompanhamento da Solicitação da Opção pelo Simples Nacional\" a partir de 20/11.",
-          "fonte": "Receita Federal",
-          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/processamento-final-das-solicitacoes-de-opcao-pelo-simples-nacional-para-2027",
-          "quando": "13/11, 09:20"
-        },
-        {
-          "fato": "O CFC (Conselho Federal de Contabilidade), a Fenacon, a Receita Federal e o Sebrae criaram uma sala de situação, com reuniões semanais, para receber e resolver problemas da transição da reforma. Entre as prioridades estão o Simples Nacional e a passagem do PIS/Cofins para a CBS (Contribuição sobre Bens e Serviços).",
-          "impacto": "Dúvidas do dia a dia sobre a reforma podem chegar à Receita por meio do seu contador e das entidades contábeis.",
-          "fonte": "Jornal Contábil",
-          "url": "https://jornalcontabil.com.br/noticia/reforma-tributaria-cfc-fenacon-e-receita-criam-grupo-para-resolver-problemas-da-transicao/",
-          "quando": "16/11, 12:09"
-        }
-      ],
-      "legislacao": [],
-      "juridico": [
-        {
-          "fato": "STJ (Superior Tribunal de Justiça), no Tema Repetitivo 1.334, decidiu por unanimidade que o vale-transporte pago em dinheiro ao funcionário entra, em regra, na base de cálculo do FGTS. Fica de fora só o vale concedido na forma da Lei 7.418/1985, com a compra dos vales pela empresa, e os casos em que a lei permite pagar em dinheiro, como o do empregado doméstico.",
-          "efeito": "Quem deposita o vale-transporte na conta do funcionário pode ter custo maior de FGTS. Revise com o contador a forma de pagar o benefício e o fechamento da folha.",
-          "fonte": "Jornal Contábil",
-          "url": "https://jornalcontabil.com.br/noticia/fgts-decisao-do-stj-afeta-vale-transporte-pago-em-dinheiro/",
-          "quando": "11/11/2026"
-        }
-      ],
-      "fontes": [
-        {
-          "nome": "Receita Federal",
-          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/perdao-das-dividas-do-mei-sera-automatico-nao-e-preciso-fazer-pedido"
-        },
-        {
-          "nome": "Receita Federal",
-          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/pgdas-d-e-atualizado-para-atender-a-reforma-tributaria-a-partir-de-novembro-de-2026"
-        },
-        {
-          "nome": "Receita Federal",
-          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/processamento-final-das-solicitacoes-de-opcao-pelo-simples-nacional-para-2027"
-        },
-        {
-          "nome": "Portal Nacional da NF-e",
-          "url": "https://www.nfe.fazenda.gov.br/portal/informe.aspx?ehCTG=false"
-        },
-        {
-          "nome": "Jornal Contábil",
-          "url": "https://jornalcontabil.com.br/noticia/reforma-tributaria-cfc-fenacon-e-receita-criam-grupo-para-resolver-problemas-da-transicao/"
-        },
-        {
-          "nome": "Jornal Contábil",
-          "url": "https://jornalcontabil.com.br/noticia/fgts-decisao-do-stj-afeta-vale-transporte-pago-em-dinheiro/"
         }
       ]
     }
