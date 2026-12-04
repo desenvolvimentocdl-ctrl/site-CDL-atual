@@ -1,6 +1,59 @@
 {
   "boletins": [
     {
+      "data": "2026-12-04",
+      "atualizadoAs": "07:10",
+      "semNovidades": false,
+      "comercio": [
+        {
+          "fato": "Segundo o Jornal Contábil, o Ministério da Fazenda publicou em 30/11 uma nova tabela com as alíquotas da CBS (Contribuição sobre Bens e Serviços) sobre combustíveis, que passam a valer a partir de 1º de março de 2027. A cobrança é feita por litro ou quilo, e não por percentual sobre o preço. As primeiras alíquotas haviam sido definidas pela Portaria MF nº 3.074/2026, de outubro. Os valores específicos ainda não foram conferidos em fonte oficial, por isso não constam neste boletim.",
+          "impacto": "Interessa a quem revende combustíveis ou tem frota própria e transporte de mercadorias: a mudança pode alterar o custo do frete e do abastecimento. Vale perguntar ao contador como a CBS dos combustíveis entra no cálculo de custos e créditos da empresa.",
+          "fonte": "Jornal Contábil",
+          "url": "https://jornalcontabil.com.br/noticia/aliquotas-cbs-combustiveis-2027/",
+          "quando": "03/12, 13:05"
+        }
+      ],
+      "legislacao": [],
+      "juridico": [
+        {
+          "fato": "Segundo o Jornal Contábil, o STJ (Superior Tribunal de Justiça) afetou, pelo rito dos recursos repetitivos, o Tema 1.473: se as gorjetas repassadas integralmente aos funcionários entram na receita bruta de empresas do Simples Nacional. A relatora é a ministra Regina Helena Costa. O julgamento do mérito ainda não tem data, e a matéria informa que as duas Turmas de Direito Público já deram decisões favoráveis aos contribuintes, sem tese definitiva.",
+          "efeito": "Pode interessar a bares, restaurantes e outros negócios do Simples que repassam gorjetas à equipe. Ainda não há tese fixada: vale acompanhar com o contador antes de mudar qualquer prática.",
+          "fonte": "Jornal Contábil",
+          "url": "https://jornalcontabil.com.br/noticia/gorjetas-podem-ficar-fora-dos-impostos-do-simples-nacional/",
+          "quando": "03/12/2026"
+        },
+        {
+          "fato": "Segundo o Jornal Contábil, o CARF (Conselho Administrativo de Recursos Fiscais) manteve a cobrança de contribuições previdenciárias sobre pagamentos feitos a quatro pessoas jurídicas que, segundo a fiscalização, disfarçavam salários e pró-labore (Acórdão nº 2002-010.618, publicado em 30/11). O conselho reduziu a multa qualificada de 150% para 100%. O caso trata do ano de 2015 e de uma empresa de serviços.",
+          "efeito": "Mostra que o Fisco pode requalificar a contratação de PJ como vínculo de trabalho quando não há serviço real prestado. Quem contrata prestadores PJ pode conferir com o contador se os contratos e a prestação efetiva estão bem documentados.",
+          "fonte": "Jornal Contábil",
+          "url": "https://jornalcontabil.com.br/noticia/contratar-pj-pode-gerar-cobranca-de-inss-veja-decisao-do-carf/",
+          "quando": "03/12/2026"
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "Jornal Contábil",
+          "url": "https://jornalcontabil.com.br/feed/"
+        },
+        {
+          "nome": "Agência Brasil – Economia",
+          "url": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml"
+        },
+        {
+          "nome": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/rss"
+        },
+        {
+          "nome": "API Dados Abertos da Câmara (PECs)",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes"
+        },
+        {
+          "nome": "CGIBS",
+          "url": "https://www.cgibs.gov.br"
+        }
+      ]
+    },
+    {
       "data": "2026-12-03",
       "atualizadoAs": "07:15",
       "semNovidades": false,
@@ -682,85 +735,6 @@
         {
           "nome": "Agência Senado — PLP 299/2026",
           "url": "https://www12.senado.leg.br/noticias/materias/2026/11/17/votacao-de-destaques-ao-ajuste-fiscal-e-remarcada-na-quarta-feira"
-        }
-      ]
-    },
-    {
-      "data": "2026-11-17",
-      "atualizadoAs": "07:10",
-      "semNovidades": false,
-      "comercio": [
-        {
-          "fato": "O limite de faturamento anual do MEI (Microempreendedor Individual) passa de R$ 81 mil para R$ 110 mil em 2027, conforme a Lei Complementar nº 238/2026, publicada em 21 de outubro. Em 2028, o teto chegará a R$ 140 mil.",
-          "impacto": "Quem está perto do teto atual ganha mais folga para vender sem ser desenquadrado. Continuam valendo as demais regras de enquadramento (atividade e natureza jurídica).",
-          "fonte": "Jornal Contábil",
-          "url": "https://jornalcontabil.com.br/noticia/mei-podera-faturar-r-110-mil-em-2027-e-contratar-mais-funcionarios/",
-          "quando": "16/11, 15:21"
-        },
-        {
-          "fato": "Parte das mudanças técnicas da NF-e (nota fiscal eletrônica) ligadas à reforma tributária, previstas para 16/11, foi adiada pela Sefaz Virtual do RS para 14/12. Seguem em vigor desde 16/11 as alterações em notas de devolução e na emissão por contribuintes sem inscrição estadual.",
-          "impacto": "Confirme com o fornecedor do sistema emissor e com o contador se o programa já está atualizado, para evitar rejeição de notas.",
-          "fonte": "Jornal Contábil",
-          "url": "https://jornalcontabil.com.br/noticia/nf-e-5-mudancas-entram-em-vigor-hoje-e-exigem-atencao-dos-contadores/",
-          "quando": "16/11, 16:33"
-        },
-        {
-          "fato": "CFC (Conselho Federal de Contabilidade), Fenacon e Receita Federal colocaram em funcionamento uma sala de situação para receber problemas da transição da reforma; a primeira reunião foi em 12/11, em Brasília. Simples Nacional, CBS e ajustes nas normas estão entre as prioridades.",
-          "impacto": "Dúvidas e travas que o contador encontrar na adaptação para a CBS (Contribuição sobre Bens e Serviços, prevista para janeiro de 2027) passam a ter um canal direto com a Receita.",
-          "fonte": "Jornal Contábil",
-          "url": "https://jornalcontabil.com.br/noticia/reforma-tributaria-cfc-fenacon-e-receita-criam-grupo-para-resolver-problemas-da-transicao/",
-          "quando": "16/11, 12:09"
-        }
-      ],
-      "legislacao": [
-        {
-          "sigla": "PLP 299/2026 (ajuste fiscal)",
-          "ementa": "Projeto de lei complementar do governo que reduz benefícios tributários de empresas e muda regras de gastos públicos. Entre os pontos em discussão nos destaques está o adiamento de repasses a estados e municípios previstos na Lei Kandir.",
-          "tramitacao": "Texto principal aprovado pelo Plenário do Senado em 12/11/2026. Os destaques (votações separadas de trechos) devem ser votados nesta semana; depois o projeto segue para a Câmara dos Deputados. Ainda não é lei.",
-          "fonte": "Agência Senado",
-          "url": "https://www12.senado.leg.br/noticias/audios/2026/11/plenario-analisa-destaques-da-oposicao-ao-projeto-de-ajuste-fiscal"
-        }
-      ],
-      "juridico": [
-        {
-          "fato": "STJ (Superior Tribunal de Justiça): a Primeira Seção decidiu por unanimidade, em 11/11/2026 (Tema Repetitivo 1.334), que o vale-transporte pago em dinheiro ao empregado entra, em regra, na base de cálculo do FGTS.",
-          "efeito": "Empresa que deposita o vale-transporte na conta ou paga em espécie pode ter de recolher FGTS sobre o valor; vale revisar com o contador a forma de concessão. Há ressalva para casos em que a lei permite o pagamento em dinheiro, como o trabalho doméstico.",
-          "fonte": "Jornal Contábil",
-          "url": "https://jornalcontabil.com.br/noticia/fgts-decisao-do-stj-afeta-vale-transporte-pago-em-dinheiro/",
-          "quando": "16/11/2026"
-        },
-        {
-          "fato": "STF (Supremo Tribunal Federal): o ministro Luiz Fux pediu destaque em 14/11, o que tirou do plenário virtual o julgamento sobre a transição do fim da escala 6x1; os quatro votos já dados (pela manutenção da decisão de Flávio Dino) perdem efeito e o julgamento recomeça em sessão presencial, sem data. A decisão liminar de Dino segue valendo.",
-          "efeito": "O calendário de transição da jornada continua o já decidido por Dino, mas o julgamento ainda pode mudar; acompanhe antes de fechar escalas para dezembro.",
-          "fonte": "Jornal Contábil",
-          "url": "https://jornalcontabil.com.br/noticia/escala-5x2-stf-interrompe-julgamento-mas-decisao-de-dino-permanece/",
-          "quando": "16/11/2026"
-        }
-      ],
-      "fontes": [
-        {
-          "nome": "Jornal Contábil — MEI",
-          "url": "https://jornalcontabil.com.br/noticia/mei-podera-faturar-r-110-mil-em-2027-e-contratar-mais-funcionarios/"
-        },
-        {
-          "nome": "Jornal Contábil — NF-e",
-          "url": "https://jornalcontabil.com.br/noticia/nf-e-5-mudancas-entram-em-vigor-hoje-e-exigem-atencao-dos-contadores/"
-        },
-        {
-          "nome": "Jornal Contábil — sala de situação",
-          "url": "https://jornalcontabil.com.br/noticia/reforma-tributaria-cfc-fenacon-e-receita-criam-grupo-para-resolver-problemas-da-transicao/"
-        },
-        {
-          "nome": "Agência Senado",
-          "url": "https://www12.senado.leg.br/noticias/audios/2026/11/plenario-analisa-destaques-da-oposicao-ao-projeto-de-ajuste-fiscal"
-        },
-        {
-          "nome": "Jornal Contábil — STJ e FGTS",
-          "url": "https://jornalcontabil.com.br/noticia/fgts-decisao-do-stj-afeta-vale-transporte-pago-em-dinheiro/"
-        },
-        {
-          "nome": "Jornal Contábil — STF e jornada 6x1",
-          "url": "https://jornalcontabil.com.br/noticia/escala-5x2-stf-interrompe-julgamento-mas-decisao-de-dino-permanece/"
         }
       ]
     }
