@@ -1,6 +1,62 @@
 {
   "boletins": [
     {
+      "data": "2026-12-05",
+      "atualizadoAs": "07:15",
+      "semNovidades": false,
+      "comercio": [
+        {
+          "fato": "Segundo a Agência Brasil, uma portaria do Ministério do Trabalho e Emprego publicada no Diário Oficial da União em 03/12 fixou regras para atividades de regime especial depois da emenda constitucional que acabou com a escala 6x1 e garantiu dois dias de folga semanal remunerados. A portaria alcança, entre outros, operadores de telemarketing, telefonistas, motoristas profissionais de longa distância e trabalhadores em serviços auxiliares de transporte aéreo. Para essas categorias, a compensação de horários poderá ser feita por convenção ou acordo coletivo, respeitado o limite constitucional médio de 42 horas semanais e os dois dias de repouso. No teleatendimento há regras de transição: jornada de até 7h12 por dia (36 horas semanais) de 16/12/2026 a 15/12/2027, e de até 6h48 por dia (34 horas semanais) de 16/12/2027 a 15/12/2028.",
+          "impacto": "Quem tem operação de telemarketing ou contrata motoristas de longa distância deve conferir com o contador e com o sindicato da categoria quais regras de compensação valem. Para o comércio em geral, a portaria não muda a rotina, mas reforça a necessidade de revisar escalas e controle de ponto antes de 16/12.",
+          "fonte": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fim-da-escala-6x1-governo-publica-regras-para-jornadas-especiais",
+          "quando": "04/12, 15:50"
+        },
+        {
+          "fato": "Segundo o Jornal Contábil, a Receita Federal confirmou que cancelará automaticamente, a partir de 01/01/2027, os débitos previdenciários do MEI (Microempreendedor Individual) com vencimento até 13/10/2026, incluindo juros e multas, conforme a Lei Complementar nº 238/2026. Para manter o benefício, quem continuar MEI precisa pagar em dia o DAS (guia mensal do MEI) de janeiro a junho de 2027. O perdão não alcança o ICMS e o ISS embutidos na guia, e quem discute a dívida na Justiça precisa desistir da ação e apresentar requerimento. Até 31/12/2026 os débitos seguem ativos e sujeitos a cobrança.",
+          "impacto": "Interessa a lojistas MEI e a quem tem fornecedores ou parceiros MEI com guias atrasadas. A orientação é não deixar de pagar o DAS de 2027 e conferir com o contador a composição das pendências.",
+          "fonte": "Jornal Contábil",
+          "url": "https://jornalcontabil.com.br/noticia/mei-precisa-cumprir-exigencia-para-manter-divida-perdoada-em-2027/",
+          "quando": "04/12, 15:05"
+        },
+        {
+          "fato": "Segundo o Jornal Contábil, a Receita Federal disponibilizou no PGDAS-D (programa que gera a guia do Simples Nacional) o módulo “Receitas Anteriores à Opção”. Ele vale para empresas que passarão a recolher pelo Simples Nacional em 01/01/2027 e que, em 2026, não eram optantes, ficaram só parte do ano no regime ou foram desenquadradas do MEI. As informações de dezembro/2025 a novembro/2026 devem ser conferidas até 20/12/2026, e as de dezembro/2026 até 20/01/2027. Os dados vêm pré-preenchidos e, se não forem revisados no prazo, serão considerados válidos pelo sistema.",
+          "impacto": "Quem vai entrar no Simples em 2027 deve pedir ao contador a conferência da receita e da folha dos 12 meses anteriores, pois esses valores definem a alíquota efetiva. Empresas que já estão no Simples desde o início de 2026 não precisam preencher.",
+          "fonte": "Jornal Contábil",
+          "url": "https://jornalcontabil.com.br/noticia/pgdas-d-ganha-modulo-para-novos-optantes-do-simples-nacional/",
+          "quando": "04/12, 09:38"
+        }
+      ],
+      "legislacao": [
+        {
+          "sigla": "AVS 1/2026 (Senado)",
+          "ementa": "Aviso que encaminha à Comissão de Assuntos Econômicos (CAE) do Senado o Acórdão 2.933/2026 do TCU (Tribunal de Contas da União), com o cálculo da alíquota de referência da CBS (Contribuição sobre Bens e Serviços) para 2027 e do redutor aplicável às compras do poder público. Os números do TCU não constam aqui por não terem sido conferidos em fonte oficial da reforma.",
+          "tramitacao": "Na pauta da CAE de terça-feira (08/12), às 10h, como primeiro item; o relator é o senador Eduardo Braga (MDB-AM). Segundo a Agência Senado, o Senado deverá fixar a alíquota de referência por resolução até 15/12. Não é PEC.",
+          "fonte": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/04/calculo-da-aliquota-da-cbs-e-emprestimos-externos-estao-na-pauta-da-cae"
+        }
+      ],
+      "juridico": [],
+      "fontes": [
+        {
+          "nome": "Agência Brasil – Economia",
+          "url": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml"
+        },
+        {
+          "nome": "Jornal Contábil",
+          "url": "https://jornalcontabil.com.br/feed/"
+        },
+        {
+          "nome": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/rss"
+        },
+        {
+          "nome": "API Dados Abertos da Câmara (PECs)",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes"
+        }
+      ]
+    },
+    {
       "data": "2026-12-04",
       "atualizadoAs": "07:10",
       "semNovidades": false,
@@ -679,62 +735,6 @@
         {
           "nome": "API de Dados Abertos da Câmara — PECs apresentadas desde 12/11 (nenhuma)",
           "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes?siglaTipo=PEC&dataApresentacaoInicio=2026-11-12&itens=100"
-        }
-      ]
-    },
-    {
-      "data": "2026-11-18",
-      "atualizadoAs": "07:15",
-      "semNovidades": false,
-      "comercio": [
-        {
-          "fato": "O secretário da Receita Federal, Robinson Barreirinhas, disse em audiência na Comissão de Assuntos Econômicos (CAE) do Senado que a Receita defende não punir quem agir de boa-fé em erros cometidos na adaptação à reforma, desde que não haja ocultação de informação nem fraude. Segundo ele, a orientação será corrigir procedimentos antes de aplicar multas. Ele também citou a \"apuração assistida\" (informações pré-organizadas pelo fisco, para o contribuinte conferir e corrigir), com piloto de um módulo simplificado de correção previsto para dezembro.",
-          "impacto": "É uma sinalização de tolerância na fase de adaptação, não uma regra publicada. Mantenha o contador e o fornecedor do sistema de notas fiscais acompanhando as orientações oficiais.",
-          "fonte": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/reforma-tributaria-receita-descarta-punicao-erros-de-boa-fe",
-          "quando": "17/11, 12:30"
-        },
-        {
-          "fato": "O Tribunal de Contas da União (TCU) recomendou uma alíquota de referência da CBS (Contribuição sobre Bens e Serviços) maior que a estimada antes pelo governo, o que gerou questionamentos no Senado. Em audiência na CAE, o ministro da Fazenda, Dario Durigan, explicou que a alíquota de referência é um parâmetro de neutralidade da arrecadação, e que a carga efetiva varia conforme o setor e o produto. O Senado tem até 15/12 para definir a alíquota por resolução.",
-          "impacto": "A alíquota final da CBS ainda não está definida. Evite repassar a clientes ou fornecedores números não oficiais; acompanhe a decisão do Senado antes de revisar preços.",
-          "fonte": "Agência Senado",
-          "url": "https://www12.senado.leg.br/noticias/materias/2026/11/17/no-senado-ministro-da-fazenda-defende-novo-tributo-sobre-o-consumo",
-          "quando": "17/11, 17:01"
-        },
-        {
-          "fato": "A Receita Federal publicou, por meio da Portaria Cotec nº 342/2026 (Diário Oficial de 13/11), o código-fonte da Calculadora de Tributos da reforma em repositório público no GitHub, com memória de cálculo e fundamentação legal.",
-          "impacto": "Empresas de software poderão usar a mesma lógica oficial nos sistemas de nota fiscal e gestão. Pergunte ao seu fornecedor como ele está se preparando.",
-          "fonte": "Receita Federal",
-          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-primeiro-codigo-fonte-aberto-no-github-e-amplia-transparencia-da-reforma-tributaria",
-          "quando": "13/11"
-        }
-      ],
-      "legislacao": [
-        {
-          "sigla": "PLP 299/2026 (ajuste fiscal)",
-          "ementa": "Projeto de lei complementar do governo que reduz benefícios tributários de empresas e muda regras de gastos públicos. Entre os destaques pendentes estão o adiamento de repasses a estados e municípios da Lei Kandir e o limite anual para pagamentos federais de compensação previdenciária.",
-          "tramitacao": "Texto principal aprovado pelo Plenário do Senado em 12/11/2026. A votação dos destaques, prevista para 17/11, foi remarcada para quarta-feira (18/11) a pedido do relator, para tentar acordo. Depois, segue para a Câmara dos Deputados. Ainda não é lei.",
-          "fonte": "Agência Senado",
-          "url": "https://www12.senado.leg.br/noticias/materias/2026/11/17/votacao-de-destaques-ao-ajuste-fiscal-e-remarcada-na-quarta-feira"
-        }
-      ],
-      "juridico": [],
-      "fontes": [
-        {
-          "nome": "Agência Brasil — Receita e boa-fé",
-          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/reforma-tributaria-receita-descarta-punicao-erros-de-boa-fe"
-        },
-        {
-          "nome": "Agência Senado — CBS",
-          "url": "https://www12.senado.leg.br/noticias/materias/2026/11/17/no-senado-ministro-da-fazenda-defende-novo-tributo-sobre-o-consumo"
-        },
-        {
-          "nome": "Receita Federal — Calculadora de Tributos",
-          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-primeiro-codigo-fonte-aberto-no-github-e-amplia-transparencia-da-reforma-tributaria"
-        },
-        {
-          "nome": "Agência Senado — PLP 299/2026",
-          "url": "https://www12.senado.leg.br/noticias/materias/2026/11/17/votacao-de-destaques-ao-ajuste-fiscal-e-remarcada-na-quarta-feira"
         }
       ]
     }
