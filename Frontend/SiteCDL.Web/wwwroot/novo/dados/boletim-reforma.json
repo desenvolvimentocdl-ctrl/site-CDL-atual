@@ -1,6 +1,62 @@
 {
   "boletins": [
     {
+      "data": "2026-12-08",
+      "atualizadoAs": "07:00",
+      "semNovidades": false,
+      "comercio": [
+        {
+          "fato": "Segundo o Jornal Contábil, a Receita Federal e o Comitê Gestor do IBS (CGIBS) publicaram o Ato Técnico Conjunto nº 14, de 03/12/2026, no Diário Oficial da União (edição extra de 04/12). O ato aprova novas especificações para a NF-e e a NFC-e (nota fiscal de consumidor), com campos e regras de validação para o IBS (Imposto sobre Bens e Serviços) e a CBS (Contribuição sobre Bens e Serviços), e cria 14 novos eventos para registrar operações ligadas aos dois tributos. Há também novidades como nota de débito para retorno por recusa parcial na entrega e registro da data de perdas, furtos e perecimento de mercadorias em estoque. O DANFE (versão impressa da nota) também será atualizado.",
+          "impacto": "Quem emite nota fiscal deve perguntar ao fornecedor do sistema de emissão (ou ao contador) se o programa será atualizado a tempo. O ambiente de homologação permite testar as mudanças antes da emissão real.",
+          "fonte": "Jornal Contábil",
+          "url": "https://jornalcontabil.com.br/noticia/receita-muda-regras-da-nf-e-e-cria-novos-eventos-para-ibs-e-cbs/",
+          "quando": "07/12, 09:53"
+        },
+        {
+          "fato": "Segundo o Jornal Contábil, empresas do Simples Nacional que optaram por recolher IBS e CBS fora do DAS (guia única do Simples) e perderem o prazo de cancelamento de dezembro ainda poderão sair desse regime em 2027, pedindo a renúncia em março (efeitos a partir de julho) ou em setembro (efeitos a partir de janeiro do ano seguinte), conforme a Resolução CGSN nº 190/2026. A matéria lembra que a janela de cancelamento da opção termina em 20/12/2026, um domingo.",
+          "impacto": "Quem está no Simples e ainda não decidiu como recolherá IBS e CBS em 2027 deve conversar com o contador antes de 20/12, mas sabe que haverá novas janelas de saída ao longo de 2027.",
+          "fonte": "Jornal Contábil",
+          "url": "https://jornalcontabil.com.br/noticia/perdeu-o-prazo-de-dezembro-empresas-ainda-podem-sair-do-regime-hibrido-em-2027/",
+          "quando": "07/12, 14:36"
+        },
+        {
+          "fato": "Segundo o Jornal Contábil, a partir de 01/01/2027 o MEI (Microempreendedor Individual) terá novas regras previstas na Lei Complementar nº 238/2026 e na Resolução CGSN nº 198/2026: ampliação do limite anual de faturamento, possibilidade de contratar até dois empregados (hoje, um) e regra de transição para quem ultrapassou o limite atual em 2026, que não implica saída automática do regime.",
+          "impacto": "MEI que está perto do limite ou pensa em contratar deve revisar o faturamento acumulado de 2026 com o contador para saber se continua enquadrado em 2027.",
+          "fonte": "Jornal Contábil",
+          "url": "https://jornalcontabil.com.br/noticia/mei-novas-regras-comecam-em-janeiro/",
+          "quando": "07/12, 17:18"
+        }
+      ],
+      "legislacao": [
+        {
+          "sigla": "PEC do ajuste fiscal (número a confirmar)",
+          "ementa": "Segundo a Agência Senado, o governo anunciou em 07/12 uma PEC (Proposta de Emenda à Constituição) com novas medidas de ajuste das contas públicas: limite de 1,8% para o crescimento real das despesas, proibição até 2030 de novas vinculações de receitas e corte de 30% em despesas de custeio e emendas parlamentares quando a dívida crescer. Um projeto de lei separado prevê aumentar a CSLL (Contribuição Social sobre o Lucro Líquido) das instituições financeiras de 20% para 25% e criar uma Cide (contribuição) sobre big techs; o governo quer aprovar tudo ainda em 2026.",
+          "tramitacao": "Anunciada em 07/12/2026; segundo a Agência Senado, deveria ser apresentada no Senado Federal no mesmo dia. Número e comissão ainda não confirmados; não há votação marcada e nada está em vigor.",
+          "fonte": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/07/senado-vai-analisar-pec-com-novas-medidas-de-ajuste-fiscal"
+        }
+      ],
+      "juridico": [],
+      "fontes": [
+        {
+          "nome": "Jornal Contábil",
+          "url": "https://jornalcontabil.com.br/"
+        },
+        {
+          "nome": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias"
+        },
+        {
+          "nome": "Agência Brasil — Economia",
+          "url": "https://agenciabrasil.ebc.com.br/economia"
+        },
+        {
+          "nome": "Câmara dos Deputados — Dados Abertos (PECs)",
+          "url": "https://dadosabertos.camara.leg.br/"
+        }
+      ]
+    },
+    {
       "data": "2026-12-07",
       "atualizadoAs": "07:10",
       "semNovidades": false,
@@ -668,54 +724,6 @@
         {
           "nome": "Agência Brasil – Economia",
           "url": "https://agenciabrasil.ebc.com.br/economia"
-        },
-        {
-          "nome": "Agência Senado",
-          "url": "https://www12.senado.leg.br/noticias"
-        },
-        {
-          "nome": "API de Dados Abertos da Câmara (PECs)",
-          "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes?siglaTipo=PEC"
-        }
-      ]
-    },
-    {
-      "data": "2026-11-20",
-      "atualizadoAs": "07:05",
-      "semNovidades": false,
-      "comercio": [
-        {
-          "fato": "O presidente Lula assinou, na quinta-feira (19), o decreto que regulamenta a escala 5x2 (cinco dias de trabalho por dois de descanso). Segundo a reportagem, o limite semanal cai de 44 para 42 horas a partir de dezembro e para 40 horas em dezembro de 2027. O ministro do Trabalho, Luiz Marinho, explicou que o salário mensal não muda, mas o valor da hora de referência sobe (divisor 210 com 42 horas e 200 com 40 horas), o que encarece a hora extra. A liminar do ministro Flávio Dino (STF) permite distribuir as 42 horas em até 8h24 por dia durante a transição, sem hora extra pelos 24 minutos adicionais.",
-          "impacto": "Quem tem escala 6x1 ou usa hora extra com frequência deve rever escalas e custo da folha com o contador. O decreto foi noticiado pela imprensa; confira o texto oficial e as convenções coletivas da categoria antes de mudar rotinas.",
-          "fonte": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/veja-como-sera-o-calculo-da-hora-extra-com-escala-de-trabalho-5x2",
-          "quando": "19/11, 16:39"
-        },
-        {
-          "fato": "O Confaz (Conselho Nacional de Política Fazendária, que reúne os secretários de Fazenda dos estados) prorrogou, pelo Convênio ICMS nº 133/2026, publicado no Diário Oficial da União de 18/11, incentivos previstos em 26 convênios até 31/12/2027. Segundo a reportagem, a medida mantém as condições vigentes em 31/12/2026, sem ampliar os benefícios, e alcança áreas como saúde, educação, pesquisa, transporte e saneamento.",
-          "impacto": "A prorrogação não é liberação automática: cada operação precisa se enquadrar nas condições do convênio correspondente. Se o seu negócio usa algum benefício de ICMS, confirme com o contador se ele está entre os prorrogados.",
-          "fonte": "Jornal Contábil",
-          "url": "https://jornalcontabil.com.br/noticia/icms-26-beneficios-fiscais-sao-prorrogados-para-2027/",
-          "quando": "19/11, 18:00"
-        },
-        {
-          "fato": "Reportagem do Jornal Contábil resume simplificações para pequenos negócios previstas no Decreto nº 13.140/2026 e na Resolução CGSN nº 195/2026 (CGSN = Comitê Gestor do Simples Nacional). Para o nanoempreendedor (atividade por conta própria de faturamento muito reduzido), o decreto dispensa inscrição no CNPJ e emissão de documentos fiscais eletrônicos ligados aos novos tributos sobre o consumo, desde que não opte pelo regime regular de IBS e CBS. Para o MEI (Microempreendedor Individual), a resolução permite usar a declaração anual simplificada (DASN-Simei) como documento fiscal eletrônico em vendas a consumidores finais pessoa física sem CNPJ.",
-          "impacto": "As dispensas têm condições e não valem para todas as atividades e operações. MEI e nanoempreendedores devem conferir com o contador se se enquadram e a partir de quando cada regra vale.",
-          "fonte": "Jornal Contábil",
-          "url": "https://jornalcontabil.com.br/noticia/mei-novas-regras-dispensam-obrigacoes-fiscais-veja-quem-ganha/",
-          "quando": "19/11, 17:31"
-        }
-      ],
-      "legislacao": [],
-      "juridico": [],
-      "fontes": [
-        {
-          "nome": "Agência Brasil – Economia",
-          "url": "https://agenciabrasil.ebc.com.br/economia"
-        },
-        {
-          "nome": "Jornal Contábil",
-          "url": "https://jornalcontabil.com.br"
         },
         {
           "nome": "Agência Senado",
