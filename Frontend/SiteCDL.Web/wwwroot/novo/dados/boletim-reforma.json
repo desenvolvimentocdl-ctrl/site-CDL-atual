@@ -1,6 +1,77 @@
 {
   "boletins": [
     {
+      "data": "2026-12-09",
+      "atualizadoAs": "07:05",
+      "semNovidades": false,
+      "comercio": [
+        {
+          "fato": "Segundo a Agência Senado, a Comissão de Assuntos Econômicos (CAE) do Senado adiou para quarta-feira (09/12), às 12h, a apresentação do relatório do senador Eduardo Braga sobre a alíquota da CBS (Contribuição sobre Bens e Serviços, tributo que substitui PIS/Pasep, IPI e Cofins). O relator disse que precisa de mais tempo de diálogo com o Ministério da Fazenda e a Receita Federal sobre os fundamentos da proposta do Tribunal de Contas da União (TCU). A matéria informa que, se o Senado não votar o tema até 22/12, a alíquota sugerida pelo TCU passa a valer provisoriamente, com cobrança a partir de 2027.",
+          "impacto": "A definição da alíquota da CBS afeta o preço e a margem de quem vende. O lojista pode pedir ao contador uma simulação assim que o número final for confirmado em fonte oficial; este boletim não traz valores por ainda não terem sido confirmados pela Receita ou pela Fazenda.",
+          "fonte": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/08/reforma-tributaria-cae-adia-analise-da-aliquota-da-cbs-para-quarta",
+          "quando": "08/12"
+        },
+        {
+          "fato": "Segundo o Jornal Contábil, o Decreto nº 13.194/2026, publicado em 02/12, acrescentou ao regulamento da CBS o artigo 61-A, que prevê a substituição de nota fiscal emitida com erro depois da entrega do produto ou serviço. As hipóteses e os procedimentos ainda serão definidos em ato conjunto da Receita Federal e do Comitê Gestor do IBS (CGIBS). Se a nota substituta mantiver o mesmo comprador, o comprador conserva o crédito já aproveitado, vinculado à nova nota.",
+          "impacto": "Ainda não é possível corrigir qualquer nota livremente: é preciso aguardar o ato conjunto. Enquanto isso, vale reforçar a conferência dos dados antes de emitir, porque erro na nota pode afetar o crédito do cliente. Converse com o contador ou com o fornecedor do sistema de emissão.",
+          "fonte": "Jornal Contábil",
+          "url": "https://jornalcontabil.com.br/noticia/nota-fiscal-errada-pode-ter-correcao-com-as-novas-regras/",
+          "quando": "08/12, 17:21"
+        },
+        {
+          "fato": "Segundo a Agência Brasil, o volume de vendas do comércio varejista variou 0,1% de setembro para outubro, segundo o IBGE, somando três meses de estabilidade. No acumulado de 12 meses, a alta é de 1,7%. Dos oito segmentos pesquisados, apenas o de hiper, supermercados, alimentos, bebidas e fumo cresceu (1,1%); o de equipamentos e material de escritório, informática e comunicação recuou 6,1%.",
+          "impacto": "O quadro indica um varejo estável, com desempenho diferente conforme o ramo. Serve de referência para o lojista comparar o próprio resultado de outubro com o do setor.",
+          "fonte": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/comercio-varia-01-em-outubro-e-soma-tres-meses-de-estabilidade",
+          "quando": "08/12, 10:41"
+        }
+      ],
+      "legislacao": [
+        {
+          "sigla": "PEC 26/2026 (Senado)",
+          "ementa": "Segundo a Agência Senado, o senador Jaques Wagner apresentou em 08/12 a PEC (Proposta de Emenda à Constituição) do pacote de ajuste fiscal. O texto prevê gatilhos de contenção de gastos, limite ao crescimento real das despesas, proibição de novas vinculações de receitas até 2030, corte de 20% nos benefícios tributários e a criação de uma Cide (Contribuição de Intervenção no Domínio Econômico) sobre serviços digitais de grandes empresas de tecnologia, sem definir alíquota nem base de cálculo.",
+          "tramitacao": "Apresentada no Senado em 08/12/2026; a matéria não informa a comissão designada. O governo quer votar a PEC ainda em 2026.",
+          "fonte": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/08/jaques-wagner-apresenta-pec-de-ajuste-fiscal-com-economia-anual-de-r-78-4-bi"
+        },
+        {
+          "sigla": "PL 6155/2026 (Câmara)",
+          "ementa": "Segundo a Agência Brasil, o projeto que reúne medidas de aumento de arrecadação do pacote fiscal prevê a Cide sobre serviços digitais de grandes plataformas, aumento da CSLL (Contribuição Social sobre o Lucro Líquido) dos bancos e imposto mínimo para produtores rurais de alta renda. Não altera tributos do comércio varejista comum.",
+          "tramitacao": "Em 08/12 o plenário da Câmara aprovou o regime de urgência (318 votos a favor e 153 contra), que dispensa a análise em comissões. A votação em plenário está prevista para 09/12.",
+          "fonte": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pacote-fiscal-camara-aprova-urgencia-para-pl-que-taxa-big-techs"
+        }
+      ],
+      "juridico": [
+        {
+          "fato": "Segundo a Agência Senado, o Plenário do Senado aprovou em 08/12 projeto que endurece as regras e as penas contra a falsificação e a adulteração de alimentos, bebidas, suplementos e cigarros, incluindo a venda pela internet, o armazenamento e a distribuição desses produtos. Quem for condenado por crime doloso (intencional) pode ficar proibido por cinco anos de comprar, vender ou estocar esses produtos. O texto também autoriza o governo a criar sistemas de rastreamento de bebidas alcoólicas.",
+          "efeito": "Como foi alterado pelo Senado, o projeto volta à Câmara e ainda não é lei. Quem vende alimentos, bebidas e suplementos deve guardar notas fiscais e comprar apenas de fornecedores regulares.",
+          "fonte": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/08/regras-contra-falsificacao-de-alimentos-bebidas-e-cigarros-retornam-a-camara",
+          "quando": "08/12/2026"
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/rss"
+        },
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml"
+        },
+        {
+          "nome": "Jornal Contábil",
+          "url": "https://jornalcontabil.com.br/feed/"
+        },
+        {
+          "nome": "API de Dados Abertos da Câmara (PECs)",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes?siglaTipo=PEC"
+        }
+      ]
+    },
+    {
       "data": "2026-12-08",
       "atualizadoAs": "07:00",
       "semNovidades": false,
@@ -673,47 +744,6 @@
       "atualizadoAs": "07:00",
       "semNovidades": true,
       "comercio": [],
-      "legislacao": [],
-      "juridico": [],
-      "fontes": [
-        {
-          "nome": "Jornal Contábil",
-          "url": "https://jornalcontabil.com.br"
-        },
-        {
-          "nome": "Agência Brasil – Economia",
-          "url": "https://agenciabrasil.ebc.com.br/economia"
-        },
-        {
-          "nome": "Agência Senado",
-          "url": "https://www12.senado.leg.br/noticias"
-        },
-        {
-          "nome": "API de Dados Abertos da Câmara (PECs)",
-          "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes?siglaTipo=PEC"
-        }
-      ]
-    },
-    {
-      "data": "2026-11-21",
-      "atualizadoAs": "07:10",
-      "semNovidades": false,
-      "comercio": [
-        {
-          "fato": "Reportagem do Jornal Contábil explica que, a partir de 2027, o crédito de IBS (Imposto sobre Bens e Serviços) e CBS (Contribuição sobre Bens e Serviços) nas compras de fornecedores do Simples Nacional dependerá de como o fornecedor recolhe esses tributos. Segundo a matéria, com base na Lei Complementar nº 214/2025, o fornecedor pode manter IBS e CBS dentro da guia unificada do Simples (DAS) ou optar pelo regime regular, mantendo os demais tributos no Simples. No primeiro caso, o comprador do regime regular aproveita crédito limitado ao valor de IBS e CBS devido pelo fornecedor no Simples; no segundo, os créditos seguem as regras do regime regular.",
-          "impacto": "Lojas que compram de pequenos fornecedores podem ter crédito diferente conforme a opção de cada um. Vale perguntar ao fornecedor qual regime ele vai adotar e conversar com o contador antes de renegociar preços. A reportagem não traz percentuais; confira as regras nos textos oficiais.",
-          "fonte": "Jornal Contábil",
-          "url": "https://jornalcontabil.com.br/noticia/simples-nacional-compras-de-fornecedores-podem-mudar-em-2027/",
-          "quando": "19/11, 15:54"
-        },
-        {
-          "fato": "A Receita Federal anunciou, na quarta-feira (18), uma parceria com o Conselho Federal de Contabilidade (CFC) para identificar empresas do regime regular que ainda têm dificuldade em destacar a CBS (Contribuição sobre Bens e Serviços) nas notas fiscais eletrônicas e avisar os contadores responsáveis. O anúncio foi feito na segunda reunião da Sala de Situação da Reforma Tributária. CFC e Fenacon também lançaram um canal digital para receber dúvidas e divulgar orientações.",
-          "impacto": "Se a empresa emite notas com CBS, o contador pode receber avisos sobre erros no preenchimento. Vale manter o sistema de emissão atualizado e alinhar com o contador a correção de eventuais inconsistências.",
-          "fonte": "Jornal Contábil",
-          "url": "https://jornalcontabil.com.br/noticia/cbs-contadores-receberao-alertas-sobre-erros-dos-clientes/",
-          "quando": "19/11, 12:13"
-        }
-      ],
       "legislacao": [],
       "juridico": [],
       "fontes": [
