@@ -1,6 +1,69 @@
 {
   "boletins": [
     {
+      "data": "2026-12-10",
+      "atualizadoAs": "07:02",
+      "semNovidades": false,
+      "comercio": [
+        {
+          "fato": "Segundo a Agência Senado, o Plenário do Senado aprovou em 09/12 a alíquota de referência de 10,5% para a CBS (Contribuição Sobre Bens e Serviços, tributo federal que substitui PIS e Cofins) em 2027, abaixo dos 11,3% calculados pelo TCU (Tribunal de Contas da União). O texto (PRS 76/2026) segue para promulgação. A matéria informa que, como o IBS (Imposto sobre Bens e Serviços) terá alíquota de 0,1% em 2027, a alíquota-padrão da CBS no ano será de 10,4%, e que a alíquota média efetiva estimada para uma cesta de consumo das famílias é de 7,1%, pois há itens com alíquota zero ou reduzida.",
+          "impacto": "É a referência para o preço e a margem do lojista a partir de 2027; a carga real varia conforme o produto vendido. Vale pedir ao contador uma simulação por linha de produto assim que a resolução for promulgada.",
+          "fonte": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027",
+          "quando": "09/12, 20:06"
+        },
+        {
+          "fato": "Segundo o Jornal Contábil, a Receita Federal ampliou a lista de benefícios fiscais que as empresas precisam informar na Dirbi (Declaração de Incentivos, Renúncias, Benefícios e Imunidades de Natureza Tributária) com 38 novos itens (174 a 211), pela Instrução Normativa RFB nº 2.353/2026, publicada em edição extra do DOU em 07/12. Os itens valem para as declarações referentes a janeiro de 2027 em diante e abrangem, entre outros, incentivos regionais, tecnologia e previdência complementar.",
+          "impacto": "Só afeta quem usa algum desses incentivos. Se a loja aproveita algum benefício fiscal, vale confirmar com o contador se ele entrou na nova lista.",
+          "fonte": "Jornal Contábil",
+          "url": "https://jornalcontabil.com.br/noticia/dirbi-em-2027-38-novos-itens-inclusos-e-mais-informacoes-sao-exigidas/",
+          "quando": "09/12, 15:15"
+        },
+        {
+          "fato": "Segundo o Jornal Contábil, que cita o Índice Omie de Desempenho Econômico das PMEs, a movimentação financeira real do pequeno e médio varejo ficou estagnada em novembro, com variação de -0,5% na comparação com novembro de 2025 (média por dias úteis), mesmo patamar de outubro. Em 2025 a Black Friday havia tido queda de 6,6%. Móveis, calçados e vestuário perderam ímpeto; livros, papelaria e joalheria avançaram.",
+          "impacto": "Mostra um consumidor mais seletivo e com crédito caro. Serve de referência para o lojista comparar o próprio resultado de novembro com o do setor.",
+          "fonte": "Jornal Contábil",
+          "url": "https://jornalcontabil.com.br/noticia/pressionado-por-juros-altos-e-endividamento-faturamento-do-pequeno-varejo-fica-estagnado-05-na-black-friday/",
+          "quando": "09/12, 17:04"
+        },
+        {
+          "fato": "Segundo a Agência Brasil, o Copom (Comitê de Política Monetária do Banco Central) manteve em 09/12 a taxa Selic em 13,75% ao ano, pela segunda reunião seguida.",
+          "impacto": "Com a Selic nesse patamar, o crédito segue caro para o lojista e para o cliente que compra parcelado.",
+          "fonte": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida",
+          "quando": "09/12, 18:57"
+        }
+      ],
+      "legislacao": [
+        {
+          "sigla": "PEC 26/2026 (Senado)",
+          "ementa": "Segundo a Agência Senado, a PEC (Proposta de Emenda à Constituição) do ajuste fiscal limita o crescimento real das despesas a menos de 1,8% ao ano quando a dívida pública crescer, proíbe novas vinculações de receitas e reduz gastos com emendas parlamentares. Na madrugada de 10/12 o relator, senador Camilo Santana, retirou do substitutivo a regra do Fundeb e o dispositivo sobre recursos do petróleo.",
+          "tramitacao": "Em Plenário do Senado: em 09/12 foi aprovado, por 52 votos a 23, calendário especial que dispensa os prazos regimentais (a PEC não passou pela CCJ). A sessão foi suspensa na madrugada e a votação do texto-base e de dois destaques deve ser retomada às 10h de 10/12. A sessão do Congresso prevista para 10/12 foi cancelada.",
+          "fonte": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/10/votacao-da-pec-do-ajuste-fiscal-deve-ser-retomada-as-10h-desta-quinta-feira"
+        }
+      ],
+      "juridico": [],
+      "fontes": [
+        {
+          "nome": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/ultimas"
+        },
+        {
+          "nome": "Agência Brasil — Economia",
+          "url": "https://agenciabrasil.ebc.com.br/economia"
+        },
+        {
+          "nome": "Jornal Contábil",
+          "url": "https://jornalcontabil.com.br/"
+        },
+        {
+          "nome": "Câmara dos Deputados — Dados Abertos (PECs)",
+          "url": "https://dadosabertos.camara.leg.br/"
+        }
+      ]
+    },
+    {
       "data": "2026-12-09",
       "atualizadoAs": "07:05",
       "semNovidades": false,
@@ -728,32 +791,6 @@
         {
           "nome": "Jornal Contábil",
           "url": "https://jornalcontabil.com.br"
-        },
-        {
-          "nome": "Agência Senado",
-          "url": "https://www12.senado.leg.br/noticias"
-        },
-        {
-          "nome": "API de Dados Abertos da Câmara (PECs)",
-          "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes?siglaTipo=PEC"
-        }
-      ]
-    },
-    {
-      "data": "2026-11-23",
-      "atualizadoAs": "07:00",
-      "semNovidades": true,
-      "comercio": [],
-      "legislacao": [],
-      "juridico": [],
-      "fontes": [
-        {
-          "nome": "Jornal Contábil",
-          "url": "https://jornalcontabil.com.br"
-        },
-        {
-          "nome": "Agência Brasil – Economia",
-          "url": "https://agenciabrasil.ebc.com.br/economia"
         },
         {
           "nome": "Agência Senado",
