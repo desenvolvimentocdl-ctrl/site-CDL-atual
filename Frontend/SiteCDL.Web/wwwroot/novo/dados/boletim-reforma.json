@@ -1,6 +1,62 @@
 {
   "boletins": [
     {
+      "data": "2026-12-11",
+      "atualizadoAs": "07:05",
+      "semNovidades": false,
+      "comercio": [
+        {
+          "fato": "Segundo a Agência Senado, o Senado aprovou em 10/12 o PL 6.155/2026, do pacote fiscal do governo, por 47 votos a 25. O texto cria a Cide-Digital (Contribuição de Intervenção no Domínio Econômico sobre serviços digitais), de 5% sobre a receita das grandes empresas de tecnologia, só para quem tem receita global de ao menos 750 milhões de euros e receita de ao menos R$ 100 milhões com serviços digitais no Brasil; eleva a CSLL (Contribuição Social sobre o Lucro Líquido) dos bancos de 20% para 25% a partir de abril de 2027; e cobra 5% de IR na fonte sobre rendimentos de pessoas físicas em LCI, LCA, CRI, CRA e LIG emitidos a partir de 2027. Como o Senado alterou o texto, ele volta para nova análise da Câmara.",
+          "impacto": "A Cide-Digital atinge só empresas de grande porte, não a loja comum. Ainda não há norma que diga se haverá repasse de custos, por exemplo no preço de anúncios digitais. O texto ainda pode mudar na Câmara; vale acompanhar.",
+          "fonte": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/10/ajuste-fiscal-projeto-que-taxa-big-techs-e-aumenta-tributo-de-bancos-volta-a-camara",
+          "quando": "10/12, 18:24"
+        },
+        {
+          "fato": "Segundo a Agência Brasil, o governo prorrogou até 31/12/2026, por decreto publicado no DOU em 10/12, a desoneração de tributos federais (PIS/Pasep, Cofins e Cide-Combustíveis) sobre a gasolina e o etanol, além da subvenção ao etanol hidratado. A Fazenda estima impacto de R$ 2,44 bilhões, compensado por receitas do petróleo, e justifica a medida pelos riscos no mercado internacional de energia.",
+          "impacto": "Mantém a carga federal menor nos combustíveis, mas a notícia lembra que isso não obriga os postos a baixar preços. Pode influenciar o custo de frete e de entregas da loja.",
+          "fonte": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-de-gasolina-e-etanol-e-prorrogada-ate-fim-do-ano",
+          "quando": "10/12, 19:56"
+        }
+      ],
+      "legislacao": [
+        {
+          "sigla": "PEC 26/2026",
+          "ementa": "PEC (Proposta de Emenda à Constituição) do ajuste fiscal: prevê limitar o crescimento real das despesas públicas a 1,8% ao ano quando a dívida crescer em relação ao PIB (hoje a regra permite até 2,5%) e reduzir despesas administrativas, emendas parlamentares e benefícios tributários nesse cenário. O governo estima economia de cerca de R$ 78 bilhões por ano.",
+          "tramitacao": "Aprovada pelo Plenário do Senado em 10/12 (68 a 7 no 1º turno e 66 a 8 no 2º). Na Câmara, em 10/12 foi apensada à PEC 287/2016 e começou a ser analisada; segundo a Agência Brasil, o presidente Hugo Motta justificou que, assim, não precisa passar por comissões, e deputados questionaram o procedimento.",
+          "fonte": "Agência Senado e Agência Brasil",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-texto-vai-a-camara"
+        },
+        {
+          "sigla": "PL 3.040/2025 (Senado)",
+          "ementa": "Permite que empresas do Lucro Real deduzam até 5% do Imposto de Renda devido ao financiar cursos de Tecnologia da Informação e Comunicação para empregados de 18 a 29 anos, com limite de R$ 100 milhões por ano de renúncia da União. Não vale para Simples Nacional nem Lucro Presumido.",
+          "tramitacao": "Aprovado pela CAE (Comissão de Assuntos Econômicos) do Senado em 08/12 e segue para análise da Câmara dos Deputados; o incentivo ainda não está em vigor.",
+          "fonte": "Jornal Contábil",
+          "url": "https://jornalcontabil.com.br/noticia/empresas-poderao-pagar-menos-ir-ao-capacitar-jovens/"
+        }
+      ],
+      "juridico": [],
+      "fontes": [
+        {
+          "nome": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/ultimas"
+        },
+        {
+          "nome": "Agência Brasil — Economia",
+          "url": "https://agenciabrasil.ebc.com.br/economia"
+        },
+        {
+          "nome": "Jornal Contábil",
+          "url": "https://jornalcontabil.com.br/"
+        },
+        {
+          "nome": "Câmara dos Deputados — Dados Abertos (PECs)",
+          "url": "https://dadosabertos.camara.leg.br/"
+        }
+      ]
+    },
+    {
       "data": "2026-12-10",
       "atualizadoAs": "07:02",
       "semNovidades": false,
@@ -746,55 +802,6 @@
         {
           "nome": "Jornal Contábil",
           "url": "https://jornalcontabil.com.br"
-        },
-        {
-          "nome": "API de Dados Abertos da Câmara (PECs)",
-          "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes?siglaTipo=PEC"
-        }
-      ]
-    },
-    {
-      "data": "2026-11-24",
-      "atualizadoAs": "07:10",
-      "semNovidades": false,
-      "comercio": [
-        {
-          "fato": "Portaria da Receita Federal publicada na segunda-feira (23) abriu o ambiente de testes do piloto da CBS (Contribuição sobre Bens e Serviços) a qualquer empresa com CNPJ. Não é mais preciso indicação de entidade representativa nem pedido prévio de participação; basta cumprir os requisitos operacionais, cadastrais e de segurança. Para usar o Portal Piloto, a empresa precisa dar procuração digital aos representantes. A Receita poderá limitar, suspender ou bloquear acessos para preservar a estabilidade do sistema, e falhas podem ser reportadas pelo canal Receita Atende.",
-          "impacto": "Quem quiser testar a emissão e a rotina da CBS antes da entrada definitiva pode participar sem burocracia extra. Vale combinar com o contador quem receberá a procuração digital e quais funcionalidades serão usadas.",
-          "fonte": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/receita-amplia-participacao-em-piloto-da-cbs-para-todas-empresas",
-          "quando": "23/11, 08:40"
-        },
-        {
-          "fato": "Reportagem do Jornal Contábil informa que o Ato Conjunto RFB/CGIBS nº 7/2026 ajustou prazos: as notas fiscais de locação de imóveis passam a ser exigidas em janeiro de 2027, e o documento específico para venda de imóveis (NF-e ABI, modelo 77) em 1º de março de 2027. A reportagem lembra que a pessoa física só entra como contribuinte de IBS (Imposto sobre Bens e Serviços) e CBS nas operações imobiliárias se atingir os limites da Lei Complementar nº 214/2025; quem aluga um ou dois imóveis abaixo dos limites não é enquadrado automaticamente.",
-          "impacto": "Lojistas que alugam o ponto comercial ou que têm imóveis alugados a terceiros podem passar a receber ou emitir nota de locação. Confirme com o contador e com a imobiliária se o seu caso está dentro da regra.",
-          "fonte": "Jornal Contábil",
-          "url": "https://jornalcontabil.com.br/noticia/alugueis-e-venda-de-imoveis-terao-novas-notas-fiscais-em-2027/",
-          "quando": "23/11, 16:41"
-        }
-      ],
-      "legislacao": [
-        {
-          "sigla": "PLP 299/2026",
-          "ementa": "Projeto de lei complementar de ajuste fiscal das contas públicas para 2027. Segundo a Agência Brasil, prevê redução de despesas e ampliação de arrecadação e reduz benefícios tributários; já foi aprovado pelo Senado em 18/11.",
-          "tramitacao": "Plenário da Câmara dos Deputados aprovou o texto-base na noite de 23/11 (353 votos a favor, 128 contra e 5 abstenções), sem alterações ao texto do Senado. Faltam os destaques (propostas de mudança em pontos específicos) serem votados; depois, segue para sanção presidencial.",
-          "fonte": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/camara-aprova-texto-base-do-projeto-de-ajuste-fiscal"
-        }
-      ],
-      "juridico": [],
-      "fontes": [
-        {
-          "nome": "Agência Brasil – Economia",
-          "url": "https://agenciabrasil.ebc.com.br/economia"
-        },
-        {
-          "nome": "Jornal Contábil",
-          "url": "https://jornalcontabil.com.br"
-        },
-        {
-          "nome": "Agência Senado",
-          "url": "https://www12.senado.leg.br/noticias"
         },
         {
           "nome": "API de Dados Abertos da Câmara (PECs)",
