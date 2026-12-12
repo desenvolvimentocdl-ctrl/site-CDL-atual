@@ -1,6 +1,55 @@
 {
   "boletins": [
     {
+      "data": "2026-12-12",
+      "atualizadoAs": "07:01",
+      "semNovidades": false,
+      "comercio": [
+        {
+          "fato": "Segundo a Agência Brasil, o Ministério do Trabalho e Emprego publicou em 11/12 a Portaria 2.184/2026, que ajusta as regras da escala 5x2 (dois dias de descanso por semana, prevista na Emenda Constitucional 141/2026). Para quem é pago por hora, dia, tarefa ou peça, o valor por unidade deve ser ajustado para que o rendimento mensal não caia com a redução da jornada. A portaria também amplia a possibilidade de compensação de folgas por convenção ou acordo coletivo e dá 180 dias, a partir da entrada em vigor da emenda, para outras categorias negociarem regimes de compensação.",
+          "impacto": "Lojas que pagam por hora ou comissão por tarefa devem revisar o cálculo da remuneração. A compensação de folgas por acordo coletivo depende de negociação com o sindicato da categoria; vale conversar com o contador e com a assessoria trabalhista.",
+          "fonte": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-portaria-estende-compensacao-de-folgas-mais-categorias",
+          "quando": "11/12, 19:30"
+        },
+        {
+          "fato": "Segundo o Jornal Contábil, com a proximidade de 31/12, empresas do comércio e da indústria precisam organizar o inventário de mercadorias, comparando a contagem física do estoque com os registros do sistema. A matéria orienta investigar a origem das diferenças (notas não lançadas, devoluções pendentes, erros de cadastro) antes de ajustar saldos e documentar itens vencidos, danificados ou parados.",
+          "impacto": "Estoque errado distorce o valor do balanço e o custo das mercadorias vendidas. Antecipar a contagem evita correria no fim do ano; o contador pode orientar quais documentos guardar.",
+          "fonte": "Jornal Contábil",
+          "url": "https://jornalcontabil.com.br/noticia/inventario-de-fim-de-ano-exige-atencao-a-estoques-e-documentos-fiscais/",
+          "quando": "11/12, 18:22"
+        }
+      ],
+      "legislacao": [
+        {
+          "sigla": "Emenda Constitucional 143/2026 (ex-PEC 26/2026)",
+          "ementa": "Emenda do ajuste fiscal: quando a dívida pública crescer em relação ao PIB, o crescimento real das despesas primárias federais deverá ficar abaixo de 1,8% ao ano, com outras medidas de contenção, entre elas redução de 20% nos benefícios tributários (ressalvadas as hipóteses previstas na Constituição). O texto também trata de precatórios e prevê a tributação de grandes empresas de serviços digitais (big techs).",
+          "tramitacao": "Promulgada pelo Congresso Nacional em sessão solene em 11/12, após aprovação no Senado em 10/12 e conclusão da votação na Câmara em 11/12. A Câmara retirou três trechos do texto do Senado, entre eles a limitação dos repasses da União aos fundos de participação (FPE e FPM) e ao Fundeb e as restrições ao financiamento empresarial de campanhas. Detalhes de aplicação dependem de regulamentação.",
+          "fonte": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/11/congresso-promulga-emenda-do-ajuste-que-pode-poupar-r-1-trilhao-em-10-anos"
+        }
+      ],
+      "juridico": [],
+      "fontes": [
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia"
+        },
+        {
+          "nome": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias"
+        },
+        {
+          "nome": "Jornal Contábil",
+          "url": "https://jornalcontabil.com.br"
+        },
+        {
+          "nome": "API de Dados Abertos da Câmara",
+          "url": "https://dadosabertos.camara.leg.br"
+        }
+      ]
+    },
+    {
       "data": "2026-12-11",
       "atualizadoAs": "07:05",
       "semNovidades": false,
@@ -761,51 +810,6 @@
         {
           "nome": "Agência Senado",
           "url": "https://www12.senado.leg.br/noticias"
-        }
-      ]
-    },
-    {
-      "data": "2026-11-25",
-      "atualizadoAs": "07:10",
-      "semNovidades": false,
-      "comercio": [
-        {
-          "fato": "Segundo o Jornal Contábil, a Resolução CGSN nº 196, de 16/11/2026 (CGSN = Comitê Gestor do Simples Nacional), adapta o Simples Nacional à reforma tributária. As mudanças ligadas à CBS (Contribuição sobre Bens e Serviços) e ao IBS (Imposto sobre Bens e Serviços) começam em 1º de janeiro de 2027, com transição até 2033. Como regra geral, a receita passa a ser considerada na emissão do documento fiscal. Quem vende a órgãos públicos deve identificar essas receitas separadamente nas declarações. No regime de caixa, valores de operações feitas até 31/12/2026 ainda não recebidos entram na apuração de dezembro de 2026, sem tributação repetida no recebimento. A Defis 2026 deve ser entregue até 31/03/2027.",
-          "impacto": "Lojistas do Simples devem alinhar com o contador a data de emissão das notas e, se usam regime de caixa, o que será apurado em dezembro de 2026.",
-          "fonte": "Jornal Contábil",
-          "url": "https://jornalcontabil.com.br/noticia/simples-nacional-veja-o-que-muda-com-a-nova-resolucao-do-cgsn/",
-          "quando": "24/11, 16:11"
-        },
-        {
-          "fato": "O Ministério do Trabalho (Secretaria de Inspeção do Trabalho) publicou a Nota Orientativa nº 12/2026, que atualiza o recolhimento do FGTS em processos trabalhistas e acordos. Para processos e acordos a partir de 1º/05/2026, o recolhimento é feito pelo FGTS Digital; até 30/04/2026, segue pela guia SEFIP 660. Pagar direto ao trabalhador não substitui o depósito na conta vinculada do FGTS, e a dívida pode continuar em aberto, sujeita a multa e juros.",
-          "impacto": "Empresas com ações ou acordos trabalhistas devem conferir com o contador por qual sistema recolher o FGTS e evitar informar duas vezes bases já enviadas ao eSocial.",
-          "fonte": "Jornal Contábil",
-          "url": "https://jornalcontabil.com.br/noticia/fgts-digital-muda-regras-para-processos-trabalhistas/",
-          "quando": "24/11, 14:08"
-        }
-      ],
-      "legislacao": [
-        {
-          "sigla": "PLP 299/2026",
-          "ementa": "Lei complementar de ajuste fiscal para 2027. Segundo a Agência Brasil, eleva de 10% para 20% a redução linear de benefícios tributários federais (isenções, créditos presumidos, regimes especiais; Simples Nacional e Zona Franca de Manaus preservados) e permite ao governo limitar temporariamente o uso de créditos tributários para compensar outros tributos. Os créditos não são extintos, mas a empresa pode ter de pagar em dinheiro.",
-          "tramitacao": "Fato novo: sancionada pelo presidente em 24/11/2026 (publicação às 17h54), após aprovação do Senado em 19/11 e da Câmara em 23/11. Para o Imposto de Renda, a mudança vale a partir de 1º/01/2027; as contribuições seguem a noventena (90 dias após a sanção). Os detalhes dependem de regulamentação do Executivo.",
-          "fonte": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/entenda-o-pacote-fiscal-que-preve-ajuste-de-ate-r-56-bilhoes"
-        }
-      ],
-      "juridico": [],
-      "fontes": [
-        {
-          "nome": "Agência Brasil – Economia",
-          "url": "https://agenciabrasil.ebc.com.br/economia"
-        },
-        {
-          "nome": "Jornal Contábil",
-          "url": "https://jornalcontabil.com.br"
-        },
-        {
-          "nome": "API de Dados Abertos da Câmara (PECs)",
-          "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes?siglaTipo=PEC"
         }
       ]
     }
